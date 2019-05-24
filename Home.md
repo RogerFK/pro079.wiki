@@ -1,7 +1,7 @@
 # Aliases
 To change aliases for the commands (that is, using `.079 cops` instead of `.079 mtf`, head over to the `pro079.txt` file inside your sm_translations folder and change it from there. That way, sharing translations is easier.
 
-Also, don't forget to change the "use" ones! Check the whole translation file!
+Also, don't forget to change the "Usage" translations too! Check the whole translation file!
 
 # Translations
 
