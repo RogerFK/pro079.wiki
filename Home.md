@@ -24,17 +24,15 @@ A guide for translations can be found here -->
 | p079_tips | boolean | true | Displays tips about how to use SCP-079 and this plugin. Can be changed so it is a custom message through translations. |
 | p079_cassie_cooldown | float | 30.0 | The default cooldown for commands that use CASSIE (if it's below 4, it will never announce it to the SCP-079s) |
 | p079_broadcast_enable | boolean | true | Enables the broadcast telling the PC there's this plugin at the start of the round |
+
+***
+
 ## Specific configs
-General/global configurations:
+ - [Teslas command configs](https://github.com/RogerFK/pro079/wiki/Tesla-commands)
+ - [MTF/Chaos command configs](https://github.com/RogerFK/pro079/wiki/MTF-Chaos-command)
+ - [SCP command configs](https://github.com/RogerFK/pro079/wiki/SCP-command)
+ - [Generator command configs](https://github.com/RogerFK/pro079/wiki/Generators-command)
 
-Teslas command:
-
-MTF command:
-
-SCP command:
-
-Generator command:
-
-Chaos command, disabled by default:
-
-Info command:
+# More info
+ - Ultimates, for now, are completely hardcoded and can't be modified. At all. Not through configs, at least. If I see enough interest in this feature, by both devs and normal users, I'll make an API for it
+ - The info command will not get completely deleted, but will get modified as it seems that a good translation can change TRANSLATION_ERROR to show what it should show. Yeah, the TRANSLATION_ERROR isn't intended. It's devs being lazy, tiny brains, both or something like that.
