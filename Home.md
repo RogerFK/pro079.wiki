@@ -22,7 +22,8 @@ A guide for translations can be found here -->
 | p079_scp | boolean | true | Enables/disables the SCP fake death messages |
 | p079_gen | boolean | true | Enables/disables the fake generator messages |
 | p079_tips | boolean | true | Displays tips about how to use SCP-079 and this plugin. Can be changed so it is a custom message through translations. |
-
+| p079_cassie_cooldown | float | 30.0 | The default cooldown for commands that use CASSIE (if it's below 4, it will never announce it to the SCP-079s) |
+| p079_broadcast_enable | boolean | true | Enables the broadcast telling the PC there's this plugin at the start of the round |
 ## Specific configs
 General/global configurations:
 
