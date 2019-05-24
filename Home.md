@@ -8,7 +8,7 @@ Also, don't forget to change the "use" ones! Check the whole translation file!
 A guide for translations can be found here --> 
 
 # Configs
-## Enable/disable features
+## Global configs
 
 | Config Option | Value Type | Default Value | Description |
 |:-------------:|:----------:|:-------------:|:----------------------------------------------------------------------------------------------------------------------:|
