@@ -5,7 +5,7 @@ Also, don't forget to change the "Usage" translations too! Check the whole trans
 
 # Translations
 
-A guide for translations can be found here --> 
+A guide for translations can be found [BY CLICKING HERE](https://github.com/RogerFK/pro079/wiki/Translations)
 
 # Configs
 ## Global configs
