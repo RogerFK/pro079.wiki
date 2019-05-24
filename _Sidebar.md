@@ -1,6 +1,6 @@
-[Home](https://github.com/RogerFK/pro079/wiki) 
+# [Home](https://github.com/RogerFK/pro079/wiki) 
 
-[Translations](https://github.com/RogerFK/pro079/wiki/Translations)
+# [Translations](https://github.com/RogerFK/pro079/wiki/Translations)
 
 ***
 **Specific configs:**
