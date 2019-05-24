@@ -1,5 +1,5 @@
 | Config Option | Value Type | Default Value | Description |
-|:-----------------:|:-----------:|:-----------------------:|:-------:|
+|:-----------------:|:-----------:|:-----------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | p079_scp | bool | true | Enables/disables this feature completely |
 | p079_scp_cooldown | float | 60.0 | Cooldown for the SCP command |
 | p079_scp_level | int | 2 | Minimum level required for the SCP command |
