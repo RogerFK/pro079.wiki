@@ -15,7 +15,8 @@ infocmd: info
 suicidecmd: suicide
 ultcmd: ultimate
 chaoscmd: chaos
-tipscmd: tips```
+tipscmd: tips
+```
 
 For example: "tipscmd: basics"
 
