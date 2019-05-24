@@ -1,7 +1,5 @@
-# [Home](https://github.com/RogerFK/pro079/wiki) 
-
-# [Translations](https://github.com/RogerFK/pro079/wiki/Translations)
-
+## [Home](https://github.com/RogerFK/pro079/wiki) 
+## [Translations](https://github.com/RogerFK/pro079/wiki/Translations)
 ***
 **Specific configs:**
  - [Teslas command configs](https://github.com/RogerFK/pro079/wiki/Tesla-commands)
