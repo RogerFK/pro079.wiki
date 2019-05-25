@@ -1,6 +1,8 @@
 # Translations
 
-Translations are inside the `sm_translations` folder. You can modify them in order to make this plugin suitable for your language. It's really handful, because maybe in a Russian server most wouldn't know wtf the plugin does.
+Translations are inside the `sm_translations` folder. You can modify them in order to make this plugin suitable for your language. It's really handful, because maybe in a Russian server most wouldn't know what this plugin does; but also spanish, italians, french, etc. and in general younger non-native speakers will appreciate these translations.
+
+If you want to contribute, feel free to do so!
 
 ## Aliases
 
